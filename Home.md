@@ -1,1 +1,1 @@
-Welcome to the lindacsscourse wiki!
+SAMPLE WIKI HOME PAGE
